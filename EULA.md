@@ -41,7 +41,7 @@ You may use the Single-Repository features of **Fumet Mise en Place** free of ch
 
 ### 2.2 Commercial License Required
 A valid paid **Commercial License** (Pro, Team, Enterprise, or OEM — as offered by Licensor) is required in any of the following cases:
-- **(a) Size or Revenue Threshold Exceeded:** Your Organization (or client Organization under Section 1.6) has **more than 5 employees OR more than EUR 2,000,000 in annual gross revenue**. Organizations exceeding these thresholds receive at most **one (1) single, non-renewable fourteen (14)-day** internal, non-production evaluation period per Organization; any further or production use requires a paid Commercial License from the first repository.
+- **(a) Size or Revenue Threshold Exceeded:** Your Organization (or client Organization under Section 1.6) has **more than 5 employees OR more than EUR 2,000,000 in annual gross revenue**. Organizations exceeding these thresholds receive at most **one (1) single, non-renewable thirty (30)-day** local, non-production evaluation period per Organization on a single repository (excluding CI/CD or team-wide rollout); any further or production use requires a paid Commercial License from the first repository.
 - **(b) Commercial Features:** Any use of **Multi-Repository / Cross-Repo** features or **Fumet Service** (e.g., quality gates, policy enforcement, routing, guardrails, ROI reporting), regardless of Organization size.
 
 ---
