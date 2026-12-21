@@ -5,7 +5,7 @@ This public repository (`fumet-dev/fumet`) contains documentation, installation 
 - **Repository scripts, documentation, and benchmark harnesses** in this repository are licensed under the **Apache License 2.0** (see below).
 - **Compiled `fumet` binaries** distributed via GitHub Releases, Homebrew, or `https://fumet.dev/install.sh` are proprietary software governed exclusively by the **Fumet End User License Agreement** ([EULA.md](./EULA.md) / https://fumet.dev/EULA.md).
   - Free for personal/non-commercial use and small organizations (≤ 5 FTE employees AND ≤ EUR 2,000,000 annual gross revenue) on single repositories.
-  - Commercial license required for larger organizations, Multi-Repo, Fumet Service, or OEM/AI-platform integration (`licensing@fumet.dev`).
+  - Commercial license required for larger organizations, Multi-Repo, Fumet Enterprise, or OEM/AI-platform integration (`licensing@fumet.dev`).
 
 ---
 
@@ -90,7 +90,7 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
 6. Trademarks. This License does not grant permission to use the trade
    names, trademarks, service marks, or product names of the Licensor
-   ("Fumet", "Fumet Mise en Place", "Fumet Service"), except as required
+   ("Fumet", "Fumet Mise en Place", "Fumet Enterprise"), except as required
    for reasonable and customary use in describing the origin of the Work.
 
 7. Disclaimer of Warranty. Unless required by applicable law or

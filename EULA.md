@@ -5,7 +5,7 @@ Copyright (c) 2026 Daljit Singh (Fumet). All rights reserved.
 
 > **Plain-English Summary (non-binding):**
 > - **Free** for personal / non-commercial use AND for small companies (**up to 5 employees AND up to EUR 2,000,000 annual revenue**) on single repositories (including internal CI/CD).
-> - **Commercial License required** (`Fumet Mise en Place Pro` or `Fumet Service`) if your organization (or client) has **more than 5 employees OR more than EUR 2,000,000 annual revenue**, or if you use **Multi-Repo (`Fumet Mise en Place Pro`)** or **Fumet Service**.
+> - **Commercial License required** (`Fumet Mise en Place Pro` or `Fumet Enterprise`) if your organization (or client) has **more than 5 employees OR more than EUR 2,000,000 annual revenue**, or if you use **Multi-Repo (`Fumet Mise en Place Pro`)** or **Fumet Enterprise**.
 > - **Strictly prohibited without an OEM agreement:** Embedding, bundling, hosting, auto-downloading, or wrapping Fumet inside any AI coding platform, IDE, agent, or cloud service (whether free or paid).
 
 IMPORTANT: INSTALLATION OR EXECUTION REQUIRES YOUR EXPLICIT ACCEPTANCE OF THIS AGREEMENT (E.G., VIA CLI PROMPT / `--accept-eula` OR CHECKBOX). IF YOU DO NOT AGREE, DO NOT DOWNLOAD, INSTALL, OR USE THE SOFTWARE.
@@ -16,7 +16,7 @@ IMPORTANT: INSTALLATION OR EXECUTION REQUIRES YOUR EXPLICIT ACCEPTANCE OF THIS A
 
 1.1 **"Licensor"** means Daljit Singh (Fumet), Böblingen, Germany (contact: licensing@fumet.dev).
 
-1.2 **"Software"** means the compiled binary distributions of Fumet (including Fumet Mise en Place, Fumet Mise en Place Pro, and Fumet Service) and accompanying documentation. No source code rights are granted under this Agreement.
+1.2 **"Software"** means the compiled binary distributions of Fumet (including Fumet Mise en Place Free, Fumet Mise en Place Pro, and Fumet Enterprise) and accompanying documentation. No source code rights are granted under this Agreement.
 
 1.3 **"Commercial Use"** means any use directly or indirectly generating revenue, commercial advantage, or monetary compensation — including internal business operations, freelance or agency work for clients, paid work on open-source projects, or use by public authorities, government agencies, or paid research institutions. **"Non-Commercial Use"** applies strictly to natural persons acting in a private capacity without direct or indirect payment.
 
@@ -40,9 +40,9 @@ You may use the Single-Repository features of **Fumet Mise en Place** free of ch
 - **(b) Internal Commercial Use by a Small Organization** on single repositories (including team use within that Small Organization and its own internal CI/CD pipelines).
 
 ### 2.2 Commercial License Required
-A valid paid **Commercial License** (`Fumet Mise en Place Pro`, `Fumet Service` Team/Enterprise, or OEM — as offered by Licensor) is required in any of the following cases:
-- **(a) Size or Revenue Threshold Exceeded:** Your Organization (or client Organization under Section 1.6) has **more than 5 employees OR more than EUR 2,000,000 in annual gross revenue**. Organizations exceeding these thresholds receive at most **one (1) single, non-renewable thirty (30)-day** local, non-production evaluation period per Organization on a single repository (excluding CI/CD or team-wide rollout); any further or production use requires a paid Commercial License (`Fumet Mise en Place Pro` or `Fumet Service`) from the first repository.
-- **(b) Commercial Features:** Any use of **Multi-Repository / Cross-Repo** features (**Fumet Mise en Place Pro**) or **Fumet Service** (e.g., quality gates, policy enforcement, routing, guardrails, ROI reporting), regardless of Organization size.
+A valid paid **Commercial License** (`Fumet Mise en Place Pro`, `Fumet Enterprise`, or OEM — as offered by Licensor) is required in any of the following cases:
+- **(a) Size or Revenue Threshold Exceeded:** Your Organization (or client Organization under Section 1.6) has **more than 5 employees OR more than EUR 2,000,000 in annual gross revenue**. Organizations exceeding these thresholds receive at most **one (1) single, non-renewable thirty (30)-day** local, non-production evaluation period per Organization on a single repository (excluding CI/CD or team-wide rollout); any further or production use requires a paid Commercial License (`Fumet Mise en Place Pro` or `Fumet Enterprise`) from the first repository.
+- **(b) Commercial Features:** Any use of **Multi-Repository / Cross-Repo** features (**Fumet Mise en Place Pro**) or **Fumet Enterprise** (e.g., quality gates, policy enforcement, routing, guardrails, ROI reporting), regardless of Organization size.
 
 ---
 
