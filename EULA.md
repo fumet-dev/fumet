@@ -1,7 +1,7 @@
 # FUMET SOFTWARE LICENSE AGREEMENT (EULA)
 
-Version 1.0 — Effective Date: [YYYY-MM-DD]
-Copyright (c) 2026 [YOUR LEGAL NAME OR COMPANY]. All rights reserved.
+Version 1.0 — Effective Date: 2026-12-21
+Copyright (c) 2026 Daljit Singh (Fumet). All rights reserved.
 
 > **Plain-English Summary (non-binding):**
 > - **Free** for personal / non-commercial use AND for small companies (**up to 5 employees AND up to EUR 2,000,000 annual revenue**) on single repositories (including internal CI/CD).
@@ -14,7 +14,7 @@ IMPORTANT: INSTALLATION OR EXECUTION REQUIRES YOUR EXPLICIT ACCEPTANCE OF THIS A
 
 ## 1. DEFINITIONS
 
-1.1 **"Licensor"** means [YOUR LEGAL NAME OR COMPANY], [STREET, ZIP, CITY, GERMANY].
+1.1 **"Licensor"** means Daljit Singh (Fumet), Böblingen, Germany (contact: licensing@fumet.dev).
 
 1.2 **"Software"** means the compiled binary distributions of Fumet (including Fumet Mise en Place and Fumet Service) and accompanying documentation. No source code rights are granted under this Agreement.
 
