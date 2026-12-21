@@ -44,10 +44,12 @@ This checks linked dynamic libraries, verifies zero HTTP/TLS/telemetry symbols, 
 
 ## Products
 
-1. **Fumet Mise en Place** *(Free Tier)*  
+1. **Fumet Mise en Place** *(Free Tier — 0 email, 0 key, 0 network)*  
    Local Pure-Rust code graph, `< 15 ms` daemon, Verbatim Edit Dossiers, and 7 native MCP tools for single repositories.
-2. **Fumet Service** *(Commercial)*  
-   Multi-Repo / Cross-Repo graphs, AST Risk Triage, Architecture Boundaries, Anti-Laziness `.skip()` Verify Gate, Symbol-Bound Invariants, Blind Dual-Agent Quality Gates, AST-Diff Security Guards, Model Routing, and `fumet gain` ROI reporting.
+2. **Fumet Mise en Place Pro** *(Commercial Key in the same binary)*  
+   Unlocks **Multi-Repo / Cross-Repo** workspaces and commercial usage for organizations with **> 5 employees or > EUR 2M revenue** via `fumet license activate <KEY>` (100% offline verification).
+3. **Fumet Service** *(Teams & Enterprise)*  
+   AST Risk Triage, Architecture Boundaries, Anti-Laziness `.skip()` Verify Gate, Symbol-Bound Invariants, Blind Dual-Agent Quality Gates, AST-Diff Security Guards, Model Routing, and `fumet gain` ROI reporting.
 
 ---
 
@@ -58,7 +60,7 @@ This public repository (documentation, installer scripts, and reproducible bench
 **Compiled Fumet binaries** distributed via GitHub Releases, Homebrew, and installers are governed by the **Fumet Software License Agreement** (`EULA.md` / `fumet --eula`):
 
 - **Free** for personal / non-commercial use **AND** for small companies (**≤ 5 employees AND ≤ EUR 2,000,000 annual revenue**) on single repositories (including internal CI/CD).
-- **Commercial License required** if your organization (or client) has **> 5 employees OR > EUR 2,000,000 annual revenue**, or if you use **Multi-Repo / Fumet Service**.
+- **Commercial License required** (`Fumet Mise en Place Pro` or `Fumet Service`) if your organization (or client) has **> 5 employees OR > EUR 2,000,000 annual revenue**, or if you use **Multi-Repo (`Fumet Mise en Place Pro`)** or **Fumet Service**.
 - **OEM / AI-Platform embedding prohibited** without a signed OEM agreement (no bundling, wrapping, hosting, or automated silent installation inside commercial IDEs, AI coding agents, or cloud platforms — free or paid).
 
 Third-party open-source attributions are bundled in `THIRD_PARTY_NOTICES.md` and accessible offline via `fumet --licenses`.
